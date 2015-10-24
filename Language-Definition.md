@@ -5,6 +5,10 @@
 * Link to formal Specification
 * Ensure all documented features actually exist and work
 
+## Formal Grammar
+
+https://github.com/lloydsparkes/Sparky/blob/master/grammar/Sparky.g4
+
 ## Files
 
 * All files in a directory are picked up.

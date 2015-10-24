@@ -30,7 +30,9 @@ Blocks can be nested forever (theoretically).
 * A block's name MUST start with a letter, and MUST only contain alphanumeric characters
 * A block's name CAN be a variable (as long as the rules above are obeyed for what the variable evaluated to)
 * A block MUST have at least a rule under it OR another block
-* A block MUST contain more than ONE table
+* A block MAY have a table
+* A block CAN inherit tables from its parents
+* A block WITH a table cannot reference its parents table
 
 **Examples:**
 
@@ -59,15 +61,15 @@ Blocks can be nested forever (theoretically).
 
 A rule is a key value pair under a block.
 
-* A rule's name MUST start with a letter, and MUST only contain alphanumeric characters
+* A rule's name MUST start with a letter, and MUST only contain alphanumeric lowercase characters
 * A rule's name CAN be a variable (as long as the rules above are obeyed for what the variable evaluated to)
 	* A rule's name cannot be the indexer variable ('$$')
 	* *This is not supported yet actually*
 * A value can be ANY string, which will be trimmed, and must end at the end of the line.
-	* If a string has '${' anywhere in it, it will be treated as having a variable in it, and will be treated as an expression
 	* Anything after a '#' will be treated as a comment
 * A value can be an expression
 	* An expression is a string which contains variables, which will be evaluated by the compiler
+        * Expressions are just simple string replacements, replacing the variable with the evaluated variable
 
 **Examples:**
 

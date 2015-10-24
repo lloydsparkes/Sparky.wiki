@@ -7,8 +7,8 @@
 
 ## Files
 
-* Currently only one file is supported at a time. 
-* Plans are to support multiple files.
+* All files in a directory are picked up.
+* There is no 'import' concept to explicitly pick up particular files
 
 ## Comments
 

@@ -134,14 +134,11 @@ Variables are a way to access values from tables, other blocks or even from exte
 * External variables name MUST be capitalised
 	* ENV is external
 	* env is internal
-	* Env is internal
-	* eNv is internal
-* Any external variable may be referenced, BUT the compiler will fail if it is not provided at compile time
+	* Env is invalid
+	* eNv is invalid
+* Any external variable may be referenced, BUT the compiler will fail if it is not provided at evaluation time
 * Internal variable SHOULD be all lowercase
-	* Mixed casing is allowed.
-	* Variable names are case insensitive UNLESS they are fully capitalised.
-		* eNv == env == Env == enV
-		* ENV != env
+	* Mixed casing is not allowed.
 * Variable names may contain a path to another block
 	* database.server.read.connectionString is a valid variable name
 * Variable names may contain a variable
